@@ -1,16 +1,32 @@
-# React + Vite
+<h1 align="center">Welcome to Keeper 👋</h1>
+<p>
+  <img alt="Version" src="https://img.shields.io/badge/version-0.0.0-blue.svg?cacheSeconds=2592000" />
+  <a href="#" target="_blank">
+    <img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg" />
+  </a>
+</p>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> A Notes App where you can keep all your notes for the day!
 
-Currently, two official plugins are available:
+## Install
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+```sh
+git clone https://github.com/Aniket-Roy22/Keeper.git
+```
 
-## React Compiler
+## Usage
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```sh
+git clone https://github.com/Aniket-Roy22/Keeper.git
+```
 
-## Expanding the ESLint configuration
+## Author
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+👤 **Aniket**
+
+* Github: [@nullPointerException](https://github.com/Aniket-Roy22)
+* LinkedIn: [@Aniket Roy](https://www.linkedin.com/in/aniket-roy404/)
+
+## Show your support
+
+Give a ⭐️ if this project helped you!
